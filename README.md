@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn_Profile-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white)](https://linkedin.com/in/mahan-khalili/)
 
-[![Telegram](https://img.shields.io/badge/Telegram-0A66C2?style=for-the-badge&amp;logo=telegram&amp;logoColor=white)](https://t.me/MaWithHan)
+[![Telegram](https://img.shields.io/badge/Telegram-0A66C2?style=for-the-badge&amp;logo=telegram&amp;logoColor=white)](https://t.me/mahan_khalili_dev)
 
 </div>
 
@@ -75,28 +75,27 @@ _Just Main Items :)_
 
 <div align="center">
 
-<h3>💻 Languages & Frameworks</h3>
+### 💻 Languages & Frameworks
 
+[Primary: Rust, Python, JS / TS](https://skillicons.dev/icons?i=rust,python,javascript,typescript)
+[Secondary: C, C++, C#, Java, PHP, HTML / CSS, Kotlin, Dart](https://skillicons.dev/icons?i=padding,c,cs,cpp,java,php,html,css,kotlin,dart,padding)
+[Frameworks/Platforms: Android, Arduino, Django, .NET, Flask, Flutter, Qt, Node.js](https://skillicons.dev/icons?i=padding,padding,androidstudio,arduino,django,dotnet,flask,flutter,qt,nodejs,padding,padding)
 
-<img src="https://skillicons.dev/icons?i=python,java,rust,javascript,typescript" alt="Python, Java, Rust, JS / TS">
-<img src="https://skillicons.dev/icons?i=padding,c,cs,cpp,php,html,css,kotlin,dart,padding" alt="C, C++, C#, PHP, HTML / CSS, Kotlin, Dart">
-<img src="https://skillicons.dev/icons?i=padding,padding,androidstudio,arduino,django,dotnet,flask,flutter,qt,nodejs,padding,padding" alt="Android, Arduino, Django, .NET, Flask, Flutter, Qt, Node.js">
+### 🧠 AI/ML & Data
 
-<h3>🧠 AI/ML & Data</h3>
+[PyTorch, TensorFlow, Scikit-learn, OpenCV](https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv)
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV">
+### 🛢️ Databases
 
-<h3>🛢️ Databases</h3>
+[MySQL, SQLite](https://skillicons.dev/icons?i=mysql,sqlite)
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="MySQL, SQLite">
+### ⚙️ DevOps & Tools
 
-<h3>⚙️ DevOps & Tools</h3>
+[Docker, Git, GitHub, GitHub Actions, Linux, Ubuntu, Arch](https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,ubuntu,arch)
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,ubuntu,arch" alt="Docker, Git, GitHub, GitHub Actions, Linux, Ubuntu, Arch">
+### 🎨 Design & Multimedia
 
-<h3>🎨 Design & Multimedia</h3>
-
-<img src="https://skillicons.dev/icons?i=figma,illustrator,photoshop,blender" alt="Figma, Adobe Illustrator, Adobe Photoshop, Blender">
+[Figma, Adobe Illustrator, Adobe Photoshop, Blender](https://skillicons.dev/icons?i=figma,illustrator,photoshop,blender)
 
 </div>
 
@@ -134,7 +133,7 @@ I am a lead member of:
 <a href="https://linkedin.com/in/mahan-khalili/" rel="nofollow">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" style="max-width: 100%;">
 </a>
-<a href="mailto:khalili1388mahan@gmail.com">
+<a href="mailto:mahan.khalili@shopeekapp.ir">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" style="max-width: 100%;">
 </a>
 <a href="https://mkh-user.github.io" rel="nofollow">
