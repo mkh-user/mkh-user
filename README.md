@@ -6,7 +6,7 @@
 
 [![Wakatime](https://img.shields.io/badge/wakatime-%2B2%2C000hrs-black?style=for-the-badge&amp;logo=wakatime&amp;logoColor=white&amp;labelColor=black&amp;color=008800)](https://wakatime.com/@2d338125-04d1-4845-afab-1079f7117f8f) 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn_Profile-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white)](https://linkedin.com/in/mahan-khalili-s/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn_Profile-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white)](https://linkedin.com/in/mahan-khalili/)
 
 [![Telegram](https://img.shields.io/badge/Telegram-0A66C2?style=for-the-badge&amp;logo=telegram&amp;logoColor=white)](https://t.me/MaWithHan)
 
@@ -131,13 +131,13 @@ I am a lead member of:
 
 <div align="center">
 
-<a href="https://linkedin.com/in/mahan-khalili-s/" rel="nofollow">
+<a href="https://linkedin.com/in/mahan-khalili/" rel="nofollow">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" style="max-width: 100%;">
 </a>
 <a href="mailto:khalili1388mahan@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" style="max-width: 100%;">
 </a>
-<a href="https://soo.is/wqLGri" rel="nofollow">
+<a href="https://mkh-user.github.io" rel="nofollow">
   <img src="https://img.shields.io/badge/More-000000?style=for-the-badge&amp;logo=about.me&amp;logoColor=white" alt="Website" style="max-width: 100%;">
 </a>
 
