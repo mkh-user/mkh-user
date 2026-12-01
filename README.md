@@ -77,25 +77,27 @@ _Just Main Items :)_
 
 ### 💻 Languages & Frameworks
 
-[Primary: Rust, Python, JS / TS](https://skillicons.dev/icons?i=rust,python,javascript,typescript)
-[Secondary: C, C++, C#, Java, PHP, HTML / CSS, Kotlin, Dart](https://skillicons.dev/icons?i=padding,c,cs,cpp,java,php,html,css,kotlin,dart,padding)
-[Frameworks/Platforms: Android, Arduino, Django, .NET, Flask, Flutter, Qt, Node.js](https://skillicons.dev/icons?i=padding,padding,androidstudio,arduino,django,dotnet,flask,flutter,qt,nodejs,padding,padding)
+![Primary: Rust, Python, JS / TS](https://skillicons.dev/icons?i=rust,python,javascript,typescript)
+
+![Secondary: C, C++, C#, Java, PHP, HTML / CSS, Kotlin, Dart](https://skillicons.dev/icons?i=padding,c,cs,cpp,java,php,html,css,kotlin,dart,padding)
+
+![Frameworks/Platforms: Android, Arduino, Django, .NET, Flask, Flutter, Qt, Node.js](https://skillicons.dev/icons?i=padding,padding,androidstudio,arduino,django,dotnet,flask,flutter,qt,nodejs,padding,padding)
 
 ### 🧠 AI/ML & Data
 
-[PyTorch, TensorFlow, Scikit-learn, OpenCV](https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv)
+![PyTorch, TensorFlow, Scikit-learn, OpenCV](https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv)
 
 ### 🛢️ Databases
 
-[MySQL, SQLite](https://skillicons.dev/icons?i=mysql,sqlite)
+![MySQL, SQLite](https://skillicons.dev/icons?i=mysql,sqlite)
 
 ### ⚙️ DevOps & Tools
 
-[Docker, Git, GitHub, GitHub Actions, Linux, Ubuntu, Arch](https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,ubuntu,arch)
+![Docker, Git, GitHub, GitHub Actions, Linux, Ubuntu, Arch](https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,ubuntu,arch)
 
 ### 🎨 Design & Multimedia
 
-[Figma, Adobe Illustrator, Adobe Photoshop, Blender](https://skillicons.dev/icons?i=figma,illustrator,photoshop,blender)
+![Figma, Adobe Illustrator, Adobe Photoshop, Blender](https://skillicons.dev/icons?i=figma,illustrator,photoshop,blender)
 
 </div>
 
