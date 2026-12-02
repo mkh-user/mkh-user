@@ -1,159 +1,44 @@
 <div align="center">
 
-![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&random=false&width=700&lines=Hey!+I'm+Mahan+Khalili+%F0%9F%91%8B;Full-Stack+%26+AI+Developer+%F0%9F%A4%96;Open+Source+Lover+%F0%9F%8C%8D;From+Iran+%F0%9F%87%AE%F0%9F%87%B7) 
+# Mahan Khalili
 
-[![GitHub Followers](https://img.shields.io/github/followers/mkh-user?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=GitHub%20followers&amp;labelColor=black&amp;color=darkviolet)](https://github.com/mkh-user) 
+**Systems & Software Architect | Technical Leadership & Governance**
 
-[![Wakatime](https://img.shields.io/badge/wakatime-%2B2%2C000hrs-black?style=for-the-badge&amp;logo=wakatime&amp;logoColor=white&amp;labelColor=black&amp;color=008800)](https://wakatime.com/@2d338125-04d1-4845-afab-1079f7117f8f) 
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn_Profile-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white)](https://linkedin.com/in/mahan-khalili/)
-
-[![Telegram](https://img.shields.io/badge/Telegram-0A66C2?style=for-the-badge&amp;logo=telegram&amp;logoColor=white)](https://t.me/mahan_khalili_dev)
-
-</div>
-
-## 👨‍💻 About Me
-
-- I'm **Mahan Khalili** (he/him), from **Iran**
-- **Full stack** developer 
-- Continuously leveling up my skillset 
-- Contributing and maintaining **Open Source Projects**
-- My most used languages are **Python and Rust** now
-
----
-
-## 🚀 What I'm Working On
-
-### 📚 Stacking experience at:
-
-- 🏗️ Software Architecture Design
-- 🛡️ Security & In-Depth Defense
-- 🤖 Advanced AI Engineering
-- ⚙️ System Programming 
-- 🌐 Open Source Maintenance 
-
-### Spending time with:
-
-- Fast, Secure, Clean backends with **Python**
-- Native, Safe, Organized apps with **Rust**
-- Precise, Structured websites with **React**
-- DX-oriented tools and libraries for **Open Source Developers**
-
-![roadmap.sh progress](https://roadmap.sh/card/tall/662a2ba24e8cd00d389ec297)
-
----
-
-## 🌟 Featured Projects
-
-|Project|Description|Tech Stack|What I Learned|
-|-|-|-|-|
-|[Shopeek](https://shopeekapp.ir)|Automated sales analytics and CRM for Iranian online shops|FastAPI, React + Tailwind|Full stack workflow and DevOps|
-|[Text Forge](https://text-forge.github.io)|A modular and really hackable lightweight Code Editor|Godot Engine|Complex software architecture and UX, special language needs, OOP, modular architectures|
-|[Graphite](https://mkh-user.github.io/graphite)|In-process and structured zero-dep graph database|Python, PyTest|Extreme programming mastering, data modeling, optimization|
-|[Pite Engine](https://github.com/piteengine/pite)|A real game engine for Python developers|Rust, Python|FFI, rendering, protocol programming, low-level programming|
-|[EnhEx](https://github.com/mkh-user/enhex)|A cross-language robust wrapper around RegEx to make it really easy to read and maintain|Rust, Web Assembly, Python, JavaScript|Language-bridges, parsers, AST, code generators, transpilers|
-|[Telesense](https://github.com/EbParsa/Telesense)|(Contribution) Lightweight behavioral telemetry kit to improve UX|TypeScript|Browser integration, distributed systems, data management|
-|[Open Source Standard](https://github.com/mkh-user/open-source-standard)|Centralized maintenance guides and standards|Markdown, Python|Docs as Code, task documentation|
-|[LearnKit](https://github.com/mkh-user/learn-kit)|Zero-dependency machine learning toolkit for Godot games|GDScript, GLSL|GPU computing, neural networks, framework design, namespace organization|
-
-#### And experience through contributing to:
-
-- Godot Engine
-- Shields.io
-- PyFENN
-- Awesome Lists
-- Lorien
-
-```rust
-... && "Even More!";
-```
-
----
-
-## 🛠️ Tech Stack
-_Just Main Items :)_
-
-<div align="center">
-
-### 💻 Languages & Frameworks
-
-![Primary: Rust, Python, JS / TS](https://skillicons.dev/icons?i=rust,python,javascript,typescript)
-
-![Secondary: C, C++, C#, Java, PHP, HTML / CSS, Kotlin, Dart](https://skillicons.dev/icons?i=padding,c,cs,cpp,java,php,html,css,kotlin,dart,padding)
-
-![Frameworks/Platforms: Android, Arduino, Django, .NET, Flask, Flutter, Qt, Node.js](https://skillicons.dev/icons?i=padding,padding,androidstudio,arduino,django,dotnet,flask,flutter,qt,nodejs,padding,padding)
-
-### 🧠 AI/ML & Data
-
-![PyTorch, TensorFlow, Scikit-learn, OpenCV](https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv)
-
-### 🛢️ Databases
-
-![MySQL, SQLite](https://skillicons.dev/icons?i=mysql,sqlite)
-
-### ⚙️ DevOps & Tools
-
-![Docker, Git, GitHub, GitHub Actions, Linux, Ubuntu, Arch](https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,ubuntu,arch)
-
-### 🎨 Design & Multimedia
-
-![Figma, Adobe Illustrator, Adobe Photoshop, Blender](https://skillicons.dev/icons?i=figma,illustrator,photoshop,blender)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahan-khalili/)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=about.me&logoColor=white)](https://mkh-user.github.io)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mahan_khalili_dev)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahan.khalili@shopeekapp.ir)
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## About Me
 
-<div align="center">
+I architect and build software across the stack—from low-level **Rust** systems to full-stack web products—focused on clean structure, speed, and reliability.
 
-<a target="_blank" rel="noopener noreferrer nofollow" href="https://github.com/mkh-user">
-  <img src="https://github-stats-extended.vercel.app/api?username=mkh-user&amp;rank_icon=percentile&amp;custom_title=GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=github_dark&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;show=all_time_contribs,prs_merged_percentage&amp;hide=contribs" alt="GitHub Stats" style="max-width: 100%;">
-</a>
-<a target="_blank" rel="noopener noreferrer nofollow" href="https://github.com/mkh-user">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=mkh-user&amp;layout=compact&amp;theme=github_dark&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&hide=jupyter%20notebook" alt="GitHub Stats" style="max-width: 100%;">
-</a>
+## Current Focus
 
-</div>
+- **Systems & Client Solutions:** Implementing low-level internal solutions and **React + FastAPI** websites and services for companies.
+- **Pite Engine:** Building an open-source 2D game engine in **Rust** with **Python** scripting and a built-in editor.
+- **Technical Leadership:** Leading architecture design, code quality, and open-source maintenance.
 
 ---
 
-## 🏢 Organizations
+## Featured Projects
 
-I am a lead member of:
+| Project | Description | Tech Stack |
+|---|---|---|
+| [Pite Engine](https://github.com/piteengine/pite) | Open-source 2D game engine with Python scripting and a built-in editor | Rust, Python |
+| [Shopeek](https://shopeekapp.ir) | Automated sales analytics and CRM for Iranian online shops | FastAPI, React, Tailwind |
+| [Graphite](https://mkh-user.github.io/graphite) | In-process, zero-dependency structured graph database | Python, PyTest |
+| [Text Forge](https://text-forge.github.io) | Modular and hackable lightweight code editor | Godot Engine, GDScript |
 
-- [Subject Team](https://github.com/subject-team): Providing professional custom applications and services for medium-scale businesses.
-- [Text Forge](https://github.com/text-forge): Maintaining a code editor built entirely in [Godot Engine](https://godotengine.org) and GDScript.
-- [Ebtekar Web](https://github.com/EbtekarWeb): High-level web services on the latest techs of the world.
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="https://linkedin.com/in/mahan-khalili/" rel="nofollow">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" style="max-width: 100%;">
-</a>
-<a href="mailto:mahan.khalili@shopeekapp.ir">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" style="max-width: 100%;">
-</a>
-<a href="https://mkh-user.github.io" rel="nofollow">
-  <img src="https://img.shields.io/badge/More-000000?style=for-the-badge&amp;logo=about.me&amp;logoColor=white" alt="Website" style="max-width: 100%;">
-</a>
-
-</div>
+**Other Projects & Contributions:** [EnhEx](https://github.com/mkh-user/enhex) (Rust/WASM/Python/JS), [Telesense](https://github.com/EbParsa/Telesense) (TypeScript), [Open Source Standard](https://github.com/mkh-user/open-source-standard), [LearnKit](https://github.com/mkh-user/learn-kit), plus contributions to Godot Engine, Shields.io, PyFENN, Awesome Lists, and Lorien.
 
 ---
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
-</p>
+## Tech Stack
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mkh-user&style=for-the-badge&color=blue" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Last%20Updated-Nov%202026-green?style=for-the-badge"/>
-</p>
+- **Core:** `Rust` · `Python` · `TypeScript` · `React` · `FastAPI`
+- **Data & Infrastructure:** `Docker` · `Linux` · `Git` · `GitHub Actions` · `SQLite` · `MySQL`
