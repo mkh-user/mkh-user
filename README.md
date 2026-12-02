@@ -34,7 +34,7 @@ I architect and build software across the stack—from low-level **Rust** system
 | [Graphite](https://mkh-user.github.io/graphite) | In-process, zero-dependency structured graph database | Python, PyTest |
 | [Text Forge](https://text-forge.github.io) | Modular and hackable lightweight code editor | Godot Engine, GDScript |
 
-**Other Projects & Contributions:** [EnhEx](https://github.com/mkh-user/enhex) (Rust/WASM/Python/JS), [Telesense](https://github.com/EbParsa/Telesense) (TypeScript), [Open Source Standard](https://github.com/mkh-user/open-source-standard), [LearnKit](https://github.com/mkh-user/learn-kit), plus contributions to Godot Engine, Shields.io, PyFENN, Awesome Lists, and Lorien.
+**Other Projects & Contributions:** [EnhEx](https://github.com/mkh-user/enhex) (Rust/WASM/Python/JS), [Telesense](https://github.com/EbParsa/Telesense) (TypeScript), [Open Source Standard](https://github.com/mkh-user/open-source-standard), [LearnKit](https://github.com/mkh-user/learn-kit), plus contributions to [Godot Engine](https://github.com/godotengine/godot), [Shields.io](https://github.com/badges/shields), [PyFENN](https://github.com/luke-cunningham-1/pyfenn.org), [Awesome Lists](https://github.com/sindresorhus/awesome), and [Lorien](https://github.com/mbrlabs/Lorien).
 
 ---
 
